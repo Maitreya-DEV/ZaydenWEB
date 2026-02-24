@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zayden.gg | Official Network</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================== GLOBAL ================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: #0a0a0f;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Animated Gradient Background */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 20% 20%, #1f1f3f, transparent),
+                radial-gradient(circle at 80% 80%, #2b0a4d, transparent),
+                radial-gradient(circle at 50% 50%, #001f3f, transparent);
+    animation: moveBG 20s linear infinite;
+    z-index: -2;
+}
+
+@keyframes moveBG {
+    0% { transform: translate(0,0); }
+    50% { transform: translate(-10%, -10%); }
+    100% { transform: translate(0,0); }
+}
+
+/* Floating particles */
+
+.particle {
+    position: absolute;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    animation: float 15s infinite linear;
+}
+
+@keyframes float {
+    from { transform: translateY(100vh); }
+    to { transform: translateY(-10vh); }
+}
+
+/* ================== NAV ================== */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    position: fixed;
+    width: 100%;
+    backdrop-filter: blur(20px);
+    background: rgba(0,0,0,0.3);
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    background: linear-gradient(90deg, #00f2ff, #8e2de2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00f2ff;
+}
+
+/* ================== HERO ================== */
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    background: linear-gradient(90deg, #00f2ff, #8e2de2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #00f2ff; }
+    to { text-shadow: 0 0 30px #8e2de2; }
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #aaa;
+    max-width: 600px;
+}
+
+.buttons {
+    margin-top: 40px;
+}
+
+.btn {
+    padding: 15px 40px;
+    margin: 10px;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.discord-btn {
+    background: linear-gradient(90deg, #5865F2, #8e2de2);
+    color: white;
+}
+
+.discord-btn:hover {
+    transform: scale(1.1);
+}
+
+.ai-btn {
+    background: linear-gradient(90deg, #00f2ff, #8e2de2);
+    color: white;
+}
+
+.ai-btn:hover {
+    transform: scale(1.1);
+}
+
+/* ================== SECTION ================== */
+
+section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 40px;
+    margin-bottom: 40px;
+    background: linear-gradient(90deg, #00f2ff, #8e2de2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    padding: 30px;
+    width: 300px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #8e2de2;
+}
+
+/* ================== FOOTER ================== */
+
+footer {
+    padding: 40px;
+    text-align: center;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(20px);
+}
+
+footer p {
+    color: #aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Zayden.gg</div>
+    <div>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#ai">Zayden AI</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>Zayden.gg Network</h1>
+    <p>The next-generation Discord community powered by innovation, design, and Zayden AI.</p>
+
+    <div class="buttons">
+        <a href="https://discord.gg/Wyg4EPbg" target="_blank">
+            <button class="btn discord-btn">Join Discord</button>
+        </a>
+
+        <a href="http://147.93.96.188:8080/" target="_blank">
+            <button class="btn ai-btn">Launch Zayden AI</button>
+        </a>
+    </div>
+</div>
+
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Professional Setup</h3>
+            <p>Clean structure, premium roles, and powerful systems built for growth.</p>
+        </div>
+        <div class="card">
+            <h3>Active Community</h3>
+            <p>Chill vibes, strong moderation, and consistent events.</p>
+        </div>
+        <div class="card">
+            <h3>Future Ready</h3>
+            <p>Integrated with Zayden AI for next-level interaction.</p>
+        </div>
+    </div>
+</section>
+
+<section id="ai">
+    <h2 class="section-title">Zayden AI</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Smart Responses</h3>
+            <p>Advanced AI built to assist, automate, and enhance community experience.</p>
+        </div>
+        <div class="card">
+            <h3>Automation</h3>
+            <p>Manage tickets, moderation, and events intelligently.</p>
+        </div>
+        <div class="card">
+            <h3>Innovation</h3>
+            <p>Powered by futuristic design and continuous updates.</p>
+        </div>
+    </div>
+</section>
+
+<footer id="contact">
+    <p>© 2026 Zayden.gg — All Rights Reserved.</p>
+</footer>
+
+<script>
+
+// Generate floating particles
+for (let i = 0; i < 30; i++) {
+    let particle = document.createElement("div");
+    particle.className = "particle";
+    particle.style.width = particle.style.height = Math.random() * 5 + "px";
+    particle.style.left = Math.random() * 100 + "vw";
+    particle.style.animationDuration = (Math.random() * 10 + 5) + "s";
+    document.body.appendChild(particle);
+}
+
+</script>
+
+</body>
+</html>
